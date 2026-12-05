@@ -28,7 +28,7 @@ class UserRegisterRequest extends FormRequest
         return [
             'username' => ['required', 'max:100'],
             'password' => ['required', 'max:100'],
-            'name' => ['required', 'max:100'],
+            'name' => ['required', 'max:100']
         ];
     }
 
